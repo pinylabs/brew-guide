@@ -4,5 +4,6 @@
   "line": "Better coffee at home, one brewing method at a time",
   "order": 20,
   "thumbnail": ".piny/thumbnail.webp",
-  "preview": ".piny/preview.webp"
+  "preview": ".piny/preview.webp",
+  "demo": "https://brew-guide.piny.cloud/"
 }
