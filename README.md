@@ -4,6 +4,8 @@
 
 Better coffee at home, one method at a time: a dark-led EmDash docs site with a guide per method.
 
+The guides, the notes and the plain pages are EmDash content, seeded from `seed/seed.json` and edited in the admin or, with EmDash's Edit mode turned on, in place on the page itself: a title, an excerpt, a guide's ratio, grind and time, the words and the featured picture. The preview home's words and pictures are still written into its page, so Edit mode does not reach them yet.
+
 ## Start it
 
 - **In Piny:** pick it in the Templates tab.
@@ -17,17 +19,17 @@ It is styled with Tailwind CSS 4. Every colour, font, type size, radius, width a
 
 ## Photos and video
 
-They are linked from their sources and never copied into this repository. The same photos are the featured pictures of the guides and notes, and every page's footer credits them:
+The site's own copies are in the repository, each at the width its largest place needs. The photos are in `seed/media`: the seed brings them into the site's media library (R2, and the local copy of it in development) as the featured pictures of the guides and notes, so an editor can replace any of them in the admin or in place, and every page draws them through EmDash's `<Image>` at the sizes its place needs. Each `$media` entry in `seed/seed.json` names its file by the repository's raw address at the commit that added it, since EmDash only downloads seeded media from a public address. The preview home draws the same files through Astro's `<Image>`, and its espresso clip and the clip's still frame are in `public/media`. Every page's footer credits them:
 
-- Home: Pour-over card; the guide page: the picture: [Nadia Valko](https://unsplash.com/@nadiavalko) on Unsplash, [Unsplash License](https://unsplash.com/license), linked from [its page](https://unsplash.com/photos/pouring-hot-water-over-coffee-grounds-in-a-pour-over-brewer-F0XGFD9Z1Uk), not copied.
-- The guide page: inline: [Karl Fredrickson](https://unsplash.com/@kfred) on Unsplash, [Unsplash License](https://unsplash.com/license), linked from [its page](https://unsplash.com/photos/person-filling-glass-container-TYIzeCiZ_60), not copied.
-- Home: AeroPress card: [Monaz Hastam](https://unsplash.com/@monazme) on Unsplash, [Unsplash License](https://unsplash.com/license), linked from [its page](https://unsplash.com/photos/a-person-pours-hot-water-into-an-aeropress-coffee-maker-tT_WIvHzH1Q), not copied.
-- Home: French press card: [Hrushi Chavhan](https://unsplash.com/@hcphotos) on Unsplash, [Unsplash License](https://unsplash.com/license), linked from [its page](https://unsplash.com/photos/a-french-press-coffee-maker-on-a-wooden-table-U8Kq-UbCkOY), not copied.
-- Home: Moka pot card: [Aaron Simpson](https://unsplash.com/@theaaronsimpson) on Unsplash, [Unsplash License](https://unsplash.com/license), linked from [its page](https://unsplash.com/photos/a-silver-moka-pot-brewing-coffee-on-a-stove-burner-xVvqC0pbvuM), not copied.
-- Home: Espresso card: [charlesdeluvio](https://unsplash.com/@charlesdeluvio) on Unsplash, [Unsplash License](https://unsplash.com/license), linked from [its page](https://unsplash.com/photos/a-woman-is-using-a-grinder-on-a-blue-mat-7QhTwU-hfYU), not copied.
-- Home: Cold brew card: [Nadia Valko](https://unsplash.com/@nadiavalko) on Unsplash, [Unsplash License](https://unsplash.com/license), linked from [its page](https://unsplash.com/photos/cold-brew-coffee-in-a-mason-jar-with-ice-WCmMU38zg1c), not copied.
-- Home: Start here, beans and grind: [Alin Luna](https://unsplash.com/@alin_luna) on Unsplash, [Unsplash License](https://unsplash.com/license), linked from [its page](https://unsplash.com/photos/brown-coffee-beans-in-white-ceramic-bowl-fHZYP7QR8NI), not copied.
-- Home: the hero, looped beside the headline: [Bobby Brown](https://www.pexels.com/video/barista-crafting-fresh-espresso-shot-30353740/) on Pexels, [Pexels License](https://www.pexels.com/license/), linked from [its page](https://www.pexels.com/video/barista-crafting-fresh-espresso-shot-30353740/), not copied.
+- Home: Pour-over card; the Pour-over guide and the pour-over test notes: the picture: [Nadia Valko](https://unsplash.com/@nadiavalko) on Unsplash, [Unsplash License](https://unsplash.com/license), from [its page](https://unsplash.com/photos/pouring-hot-water-over-coffee-grounds-in-a-pour-over-brewer-F0XGFD9Z1Uk), kept as `seed/media/pour-over.jpg`.
+- The guide page: inline: [Karl Fredrickson](https://unsplash.com/@kfred) on Unsplash, [Unsplash License](https://unsplash.com/license), from [its page](https://unsplash.com/photos/person-filling-glass-container-TYIzeCiZ_60). It belongs to the accepted design's guide page, which no page of this preview shows yet, so no copy is kept.
+- Home: AeroPress card; the AeroPress guide: [Monaz Hastam](https://unsplash.com/@monazme) on Unsplash, [Unsplash License](https://unsplash.com/license), from [its page](https://unsplash.com/photos/a-person-pours-hot-water-into-an-aeropress-coffee-maker-tT_WIvHzH1Q), kept as `seed/media/aeropress.jpg`.
+- Home: French press card; the French press guide: [Hrushi Chavhan](https://unsplash.com/@hcphotos) on Unsplash, [Unsplash License](https://unsplash.com/license), from [its page](https://unsplash.com/photos/a-french-press-coffee-maker-on-a-wooden-table-U8Kq-UbCkOY), kept as `seed/media/french-press.jpg`.
+- Home: Moka pot card; the Moka pot guide: [Aaron Simpson](https://unsplash.com/@theaaronsimpson) on Unsplash, [Unsplash License](https://unsplash.com/license), from [its page](https://unsplash.com/photos/a-silver-moka-pot-brewing-coffee-on-a-stove-burner-xVvqC0pbvuM), kept as `seed/media/moka-pot.jpg`.
+- Home: Espresso card; the Espresso guide and the note on grinding one step finer: [charlesdeluvio](https://unsplash.com/@charlesdeluvio) on Unsplash, [Unsplash License](https://unsplash.com/license), from [its page](https://unsplash.com/photos/a-woman-is-using-a-grinder-on-a-blue-mat-7QhTwU-hfYU), kept as `seed/media/espresso.jpg`.
+- Home: Cold brew card; the Cold brew guide: [Nadia Valko](https://unsplash.com/@nadiavalko) on Unsplash, [Unsplash License](https://unsplash.com/license), from [its page](https://unsplash.com/photos/cold-brew-coffee-in-a-mason-jar-with-ice-WCmMU38zg1c), kept as `seed/media/cold-brew.jpg`.
+- Home: Start here, beans and grind; the note on weighing your coffee: [Alin Luna](https://unsplash.com/@alin_luna) on Unsplash, [Unsplash License](https://unsplash.com/license), from [its page](https://unsplash.com/photos/brown-coffee-beans-in-white-ceramic-bowl-fHZYP7QR8NI), kept as `seed/media/beans.jpg`.
+- Home: the hero, looped beside the headline, and its still frame: [Bobby Brown](https://www.pexels.com/video/barista-crafting-fresh-espresso-shot-30353740/) on Pexels, [Pexels License](https://www.pexels.com/license/), from [its page](https://www.pexels.com/video/barista-crafting-fresh-espresso-shot-30353740/), kept as `public/media/espresso-shot.mp4` and `espresso-shot-poster.jpg`.
 
 ## Licence
 

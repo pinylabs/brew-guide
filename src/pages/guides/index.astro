@@ -56,7 +56,7 @@ const guidesWithTags = guides.map((post) => ({
 									{facts.length > 0 && (
 										<dl class="facts" style={`--n: ${facts.length}`}>
 											{facts.map(([label]) => <dt>{label}</dt>)}
-											{facts.map(([, value]) => <dd>{value}</dd>)}
+											{facts.map(([field, value]) => <dd {...post.edit[field]}>{value}</dd>)}
 										</dl>
 									)}
 								</a>

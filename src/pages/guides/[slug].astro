@@ -84,7 +84,7 @@ const facts = guideFacts(post.data);
 				facts.length > 0 && (
 					<dl class="facts facts-lg" style={`--n: ${facts.length}`}>
 						{facts.map(([label]) => <dt>{label}</dt>)}
-						{facts.map(([, value]) => <dd>{value}</dd>)}
+						{facts.map(([field, value]) => <dd {...post.edit[field]}>{value}</dd>)}
 					</dl>
 				)
 			}

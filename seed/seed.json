@@ -848,9 +848,10 @@
 					"title": "Pour-over",
 					"featured_image": {
 						"$media": {
-							"url": "https://images.unsplash.com/photo-1759259639356-7c6e74eed1ec?w=1600&q=80&fm=jpg&fit=max",
+							"url": "https://raw.githubusercontent.com/pinylabs/brew-guide/e803a367e4847263e27b6a65b5b85611fcf66d0a/seed/media/pour-over.jpg",
 							"alt": "Hot water poured over coffee in a pour-over cone",
-							"filename": "pour-over.jpg"
+							"filename": "pour-over.jpg",
+							"libraryCaption": "Nadia Valko, Unsplash"
 						}
 					},
 					"ratio": "1:16",
@@ -1417,9 +1418,10 @@
 					"title": "AeroPress",
 					"featured_image": {
 						"$media": {
-							"url": "https://images.unsplash.com/photo-1783351583601-f9a0fd43e658?w=1600&q=80&fm=jpg&fit=max",
+							"url": "https://raw.githubusercontent.com/pinylabs/brew-guide/e803a367e4847263e27b6a65b5b85611fcf66d0a/seed/media/aeropress.jpg",
 							"alt": "Hot water poured into an AeroPress",
-							"filename": "aeropress.jpg"
+							"filename": "aeropress.jpg",
+							"libraryCaption": "Monaz Hastam, Unsplash"
 						}
 					},
 					"ratio": "1:15",
@@ -1947,9 +1949,10 @@
 					"title": "French press",
 					"featured_image": {
 						"$media": {
-							"url": "https://images.unsplash.com/photo-1708127368781-cd5f069a90a5?w=1600&q=80&fm=jpg&fit=max",
+							"url": "https://raw.githubusercontent.com/pinylabs/brew-guide/e803a367e4847263e27b6a65b5b85611fcf66d0a/seed/media/french-press.jpg",
 							"alt": "A French press on a wooden table",
-							"filename": "french-press.jpg"
+							"filename": "french-press.jpg",
+							"libraryCaption": "Hrushi Chavhan, Unsplash"
 						}
 					},
 					"ratio": "1:15",
@@ -2431,9 +2434,10 @@
 					"title": "Moka pot",
 					"featured_image": {
 						"$media": {
-							"url": "https://images.unsplash.com/photo-1781574120734-c3fceee09415?w=1600&q=80&fm=jpg&fit=max",
+							"url": "https://raw.githubusercontent.com/pinylabs/brew-guide/e803a367e4847263e27b6a65b5b85611fcf66d0a/seed/media/moka-pot.jpg",
 							"alt": "A moka pot brewing on a stove",
-							"filename": "moka-pot.jpg"
+							"filename": "moka-pot.jpg",
+							"libraryCaption": "Aaron Simpson, Unsplash"
 						}
 					},
 					"ratio": "water to valve",
@@ -2920,9 +2924,10 @@
 					"title": "Espresso",
 					"featured_image": {
 						"$media": {
-							"url": "https://images.unsplash.com/photo-1573761877924-7babc31ca392?w=1600&q=80&fm=jpg&fit=max",
+							"url": "https://raw.githubusercontent.com/pinylabs/brew-guide/e803a367e4847263e27b6a65b5b85611fcf66d0a/seed/media/espresso.jpg",
 							"alt": "Tamping ground coffee into a portafilter",
-							"filename": "espresso.jpg"
+							"filename": "espresso.jpg",
+							"libraryCaption": "charlesdeluvio, Unsplash"
 						}
 					},
 					"ratio": "1:2 (18 g in, 36 g out)",
@@ -3424,9 +3429,10 @@
 					"title": "Cold brew",
 					"featured_image": {
 						"$media": {
-							"url": "https://images.unsplash.com/photo-1759259639356-6eee63241869?w=1600&q=80&fm=jpg&fit=max",
+							"url": "https://raw.githubusercontent.com/pinylabs/brew-guide/e803a367e4847263e27b6a65b5b85611fcf66d0a/seed/media/cold-brew.jpg",
 							"alt": "Cold brew over ice in a mason jar",
-							"filename": "cold-brew.jpg"
+							"filename": "cold-brew.jpg",
+							"libraryCaption": "Nadia Valko, Unsplash"
 						}
 					},
 					"ratio": "1:8",
@@ -3915,9 +3921,10 @@
 					"title": "Test notes: the pour-over recipe",
 					"featured_image": {
 						"$media": {
-							"url": "https://images.unsplash.com/photo-1759259639356-7c6e74eed1ec?w=1600&q=80&fm=jpg&fit=max",
+							"url": "https://raw.githubusercontent.com/pinylabs/brew-guide/e803a367e4847263e27b6a65b5b85611fcf66d0a/seed/media/pour-over.jpg",
 							"alt": "Hot water poured over coffee in a pour-over cone",
-							"filename": "pour-over.jpg"
+							"filename": "pour-over.jpg",
+							"libraryCaption": "Nadia Valko, Unsplash"
 						}
 					},
 					"excerpt": "Pour-over, 15 g to 250 g, brewed three times by a person. One change: the grind, one step finer.",
@@ -4157,9 +4164,10 @@
 					"title": "Weigh your coffee",
 					"featured_image": {
 						"$media": {
-							"url": "https://images.unsplash.com/photo-1587734195342-39d4b9b2ff05?w=1600&q=80&fm=jpg&fit=max",
+							"url": "https://raw.githubusercontent.com/pinylabs/brew-guide/e803a367e4847263e27b6a65b5b85611fcf66d0a/seed/media/beans.jpg",
 							"alt": "Roasted coffee beans in a white bowl",
-							"filename": "beans.jpg"
+							"filename": "beans.jpg",
+							"libraryCaption": "Alin Luna, Unsplash"
 						}
 					},
 					"excerpt": "A scale changes more than any machine. Why every recipe here is written in grams.",
@@ -4285,9 +4293,10 @@
 					"title": "When it tastes sour, grind one step finer",
 					"featured_image": {
 						"$media": {
-							"url": "https://images.unsplash.com/photo-1573761877924-7babc31ca392?w=1600&q=80&fm=jpg&fit=max",
+							"url": "https://raw.githubusercontent.com/pinylabs/brew-guide/e803a367e4847263e27b6a65b5b85611fcf66d0a/seed/media/espresso.jpg",
 							"alt": "Tamping ground coffee into a portafilter",
-							"filename": "espresso.jpg"
+							"filename": "espresso.jpg",
+							"libraryCaption": "charlesdeluvio, Unsplash"
 						}
 					},
 					"excerpt": "Sour means the water ran through too fast. The grinder is the first thing to change, one step at a time.",
