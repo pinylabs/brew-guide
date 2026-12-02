@@ -40,7 +40,7 @@ import "../styles/global.css";
 </div></header>
 <main>
 <section class="hero-shade relative isolate h-220 overflow-hidden max-md:h-190">
-  <video class="absolute inset-0 -z-2 size-full object-cover object-[70%_50%]" muted loop playsinline preload="none" poster="/media/espresso-shot-poster.jpg" data-src="/media/espresso-shot.mp4" aria-label="Espresso pouring into a glass"></video>
+  <video class="absolute inset-0 -z-2 size-full object-cover object-[70%_50%]" muted loop playsinline preload="none" poster="/media/espresso-shot-poster.webp" data-src="/media/espresso-shot.mp4" aria-label="Espresso pouring into a glass"></video>
   <div class="wrap flex h-full flex-col justify-center max-md:justify-end max-md:pb-14">
     <h1 class="max-w-headline font-display text-hero max-md:text-hero-sm"><span class="headline-word" style="--i:0">Better</span> <span class="headline-word" style="--i:1">coffee</span> <span class="headline-word" style="--i:2">at</span> <em class="headline-word text-primary-500 italic" style="--i:3">home.</em></h1>
     <p class="motion-fade mt-6.5 mb-7.5 max-w-blurb text-lede text-neutral-400 max-md:text-lg">One page for each way of brewing: the recipe, the steps with a timer, and what to change when it tastes wrong.</p>
@@ -89,14 +89,18 @@ import "../styles/global.css";
   }
 })();
 
-// A hero's loop: the poster shows first; the clip loads and plays only with motion allowed and the page visible.
+// A hero's loop: the poster shows first; the clip loads and plays only with motion allowed, once the page itself has
+// loaded, so that its weight does not hold back the page's fonts and photos.
 (() => {
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches || document.documentElement.classList.contains('still');
-  for (const video of document.querySelectorAll('video[data-src]')) {
-    if (still) continue;
-    video.src = video.dataset.src;
-    video.play().catch(() => {});
-  }
+  const start = () => {
+    for (const video of document.querySelectorAll('video[data-src]')) {
+      if (still) continue;
+      video.src = video.dataset.src;
+      video.play().catch(() => {});
+    }
+  };
+  if (document.readyState === 'complete') start(); else addEventListener('load', start, { once: true });
 })();
 </script>
 </body>
