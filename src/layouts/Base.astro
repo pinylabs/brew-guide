@@ -54,7 +54,8 @@ const pageCtx = createPublicPageContext({
 	pageTitle: pageTitle ?? title,
 	description: pageDescription,
 	canonical,
-	image,
+	// A page with no picture of its own is shared with the template's, a picture of its home page.
+	image: image ?? new URL("/share.jpg", Astro.url).href,
 	content,
 	siteName: siteTitle,
 });
