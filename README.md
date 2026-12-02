@@ -6,6 +6,12 @@ Better coffee at home, one method at a time: a dark-led EmDash docs site with a 
 
 The guides, the notes and the plain pages are EmDash content, seeded from `seed/seed.json` and edited in the admin or, with EmDash's Edit mode turned on, in place on the page itself: a title, an excerpt, a guide's ratio, grind and time, the words and the featured picture. The preview home's words and pictures are still written into its page, so Edit mode does not reach them yet.
 
+![Brew Guide's home page](.piny/preview.webp)
+
+## Demo
+
+The live demo: [brew-guide.piny.cloud](https://brew-guide.piny.cloud/).
+
 ## Start it
 
 - **In Piny:** pick it in the Templates tab.
