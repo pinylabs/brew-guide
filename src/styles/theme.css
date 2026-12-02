@@ -70,14 +70,14 @@
   --color-neutral: #0d0907;
 
   /* Fonts. Fraunces, the serif, comes in the design's settings of its soft, wonky and optical-size axes. */
-  --font-sans: "DM Sans", system-ui, sans-serif;
-  --font-serif: "Fraunces", Georgia, serif;
-  --font-mono: "DM Mono", ui-monospace, monospace;
-  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: var(--font-dm-sans);
+  --font-serif: var(--font-fraunces);
+  --font-mono: var(--font-dm-mono);
+  --font-display: var(--font-fraunces);
   --font-display--font-variation-settings: "SOFT" 100, "WONK" 1, "opsz" 144;
-  --font-display-straight: "Fraunces", Georgia, serif;
+  --font-display-straight: var(--font-fraunces);
   --font-display-straight--font-variation-settings: "SOFT" 100, "opsz" 144;
-  --font-wonk: "Fraunces", Georgia, serif;
+  --font-wonk: var(--font-fraunces);
   --font-wonk--font-variation-settings: "SOFT" 100, "WONK" 1;
 
   /* Type scale. Display steps carry their line height and tracking; the -sm steps are their phone sizes. A step

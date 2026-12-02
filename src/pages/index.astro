@@ -1,4 +1,5 @@
 ---
+import { Font } from "astro:assets";
 // The preview home, from its accepted design. The full template is being built by the Pinies;
 // until then this page is the theme's home and the rest of the site is EmDash's own template.
 // Its photos are the guides' own pictures in seed/media, drawn through astro:assets at the widths each place needs;
@@ -21,8 +22,9 @@ import "../styles/global.css";
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Brew Guide — better coffee at home</title>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..700,0..100,0..1;1,9..144,300..700,0..100,0..1&family=DM+Sans:opsz,wght@9..40,400..700&family=DM+Mono:wght@400;500&display=swap">
+<Font cssVariable="--font-fraunces" preload={[{ style: "normal" }]} />
+<Font cssVariable="--font-dm-sans" />
+<Font cssVariable="--font-dm-mono" />
 </head>
 <body>
 <header class="absolute inset-x-0 top-0 z-5"><div class="wrap flex h-20 items-center justify-between">
