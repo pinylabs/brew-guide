@@ -848,7 +848,7 @@
 					"title": "Pour-over",
 					"featured_image": {
 						"$media": {
-							"url": "https://raw.githubusercontent.com/pinylabs/brew-guide/e803a367e4847263e27b6a65b5b85611fcf66d0a/seed/media/pour-over.jpg",
+							"url": "https://raw.githubusercontent.com/pinylabs/brew-guide/67491fa9509b111d5e88de95b6d142abaac20486/seed/media/pour-over.jpg",
 							"alt": "Hot water poured over coffee in a pour-over cone",
 							"filename": "pour-over.jpg",
 							"libraryCaption": "Nadia Valko, Unsplash"
@@ -1418,7 +1418,7 @@
 					"title": "AeroPress",
 					"featured_image": {
 						"$media": {
-							"url": "https://raw.githubusercontent.com/pinylabs/brew-guide/e803a367e4847263e27b6a65b5b85611fcf66d0a/seed/media/aeropress.jpg",
+							"url": "https://raw.githubusercontent.com/pinylabs/brew-guide/67491fa9509b111d5e88de95b6d142abaac20486/seed/media/aeropress.jpg",
 							"alt": "Hot water poured into an AeroPress",
 							"filename": "aeropress.jpg",
 							"libraryCaption": "Monaz Hastam, Unsplash"
@@ -1949,7 +1949,7 @@
 					"title": "French press",
 					"featured_image": {
 						"$media": {
-							"url": "https://raw.githubusercontent.com/pinylabs/brew-guide/e803a367e4847263e27b6a65b5b85611fcf66d0a/seed/media/french-press.jpg",
+							"url": "https://raw.githubusercontent.com/pinylabs/brew-guide/67491fa9509b111d5e88de95b6d142abaac20486/seed/media/french-press.jpg",
 							"alt": "A French press on a wooden table",
 							"filename": "french-press.jpg",
 							"libraryCaption": "Hrushi Chavhan, Unsplash"
@@ -2434,7 +2434,7 @@
 					"title": "Moka pot",
 					"featured_image": {
 						"$media": {
-							"url": "https://raw.githubusercontent.com/pinylabs/brew-guide/e803a367e4847263e27b6a65b5b85611fcf66d0a/seed/media/moka-pot.jpg",
+							"url": "https://raw.githubusercontent.com/pinylabs/brew-guide/67491fa9509b111d5e88de95b6d142abaac20486/seed/media/moka-pot.jpg",
 							"alt": "A moka pot brewing on a stove",
 							"filename": "moka-pot.jpg",
 							"libraryCaption": "Aaron Simpson, Unsplash"
@@ -2924,7 +2924,7 @@
 					"title": "Espresso",
 					"featured_image": {
 						"$media": {
-							"url": "https://raw.githubusercontent.com/pinylabs/brew-guide/e803a367e4847263e27b6a65b5b85611fcf66d0a/seed/media/espresso.jpg",
+							"url": "https://raw.githubusercontent.com/pinylabs/brew-guide/67491fa9509b111d5e88de95b6d142abaac20486/seed/media/espresso.jpg",
 							"alt": "Tamping ground coffee into a portafilter",
 							"filename": "espresso.jpg",
 							"libraryCaption": "charlesdeluvio, Unsplash"
@@ -3429,7 +3429,7 @@
 					"title": "Cold brew",
 					"featured_image": {
 						"$media": {
-							"url": "https://raw.githubusercontent.com/pinylabs/brew-guide/e803a367e4847263e27b6a65b5b85611fcf66d0a/seed/media/cold-brew.jpg",
+							"url": "https://raw.githubusercontent.com/pinylabs/brew-guide/67491fa9509b111d5e88de95b6d142abaac20486/seed/media/cold-brew.jpg",
 							"alt": "Cold brew over ice in a mason jar",
 							"filename": "cold-brew.jpg",
 							"libraryCaption": "Nadia Valko, Unsplash"
@@ -3921,7 +3921,7 @@
 					"title": "Test notes: the pour-over recipe",
 					"featured_image": {
 						"$media": {
-							"url": "https://raw.githubusercontent.com/pinylabs/brew-guide/e803a367e4847263e27b6a65b5b85611fcf66d0a/seed/media/pour-over.jpg",
+							"url": "https://raw.githubusercontent.com/pinylabs/brew-guide/67491fa9509b111d5e88de95b6d142abaac20486/seed/media/pour-over.jpg",
 							"alt": "Hot water poured over coffee in a pour-over cone",
 							"filename": "pour-over.jpg",
 							"libraryCaption": "Nadia Valko, Unsplash"
@@ -4164,7 +4164,7 @@
 					"title": "Weigh your coffee",
 					"featured_image": {
 						"$media": {
-							"url": "https://raw.githubusercontent.com/pinylabs/brew-guide/e803a367e4847263e27b6a65b5b85611fcf66d0a/seed/media/beans.jpg",
+							"url": "https://raw.githubusercontent.com/pinylabs/brew-guide/67491fa9509b111d5e88de95b6d142abaac20486/seed/media/beans.jpg",
 							"alt": "Roasted coffee beans in a white bowl",
 							"filename": "beans.jpg",
 							"libraryCaption": "Alin Luna, Unsplash"
@@ -4293,7 +4293,7 @@
 					"title": "When it tastes sour, grind one step finer",
 					"featured_image": {
 						"$media": {
-							"url": "https://raw.githubusercontent.com/pinylabs/brew-guide/e803a367e4847263e27b6a65b5b85611fcf66d0a/seed/media/espresso.jpg",
+							"url": "https://raw.githubusercontent.com/pinylabs/brew-guide/67491fa9509b111d5e88de95b6d142abaac20486/seed/media/espresso.jpg",
 							"alt": "Tamping ground coffee into a portafilter",
 							"filename": "espresso.jpg",
 							"libraryCaption": "charlesdeluvio, Unsplash"
