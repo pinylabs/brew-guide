@@ -40,7 +40,7 @@ export default defineConfig({
 			display: "swap",
 			options: {
 				variants: [
-					{ src: ["@fontsource-variable/dm-sans/files/dm-sans-latin-opsz-normal.woff2"], weight: "400 700", style: "normal" },
+					{ src: ["@fontsource-variable/dm-sans/files/dm-sans-latin-wght-normal.woff2"], weight: "400 700", style: "normal" },
 				],
 			},
 		},
