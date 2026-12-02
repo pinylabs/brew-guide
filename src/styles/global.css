@@ -41,6 +41,10 @@
   @apply rounded-card border border-neutral-600 bg-neutral-800 dark:border-neutral-750 dark:bg-neutral-950;
 }
 
+/* A photo served in two formats sits in a <picture>, which takes no part in the layout: the photo inside it is
+   sized and placed as it would be on its own. */
+picture { display: contents; }
+
 @layer base {
   /* The preflight sets a line height of 1.5 on the root; the design reads the font's own. */
   html {
@@ -406,7 +410,7 @@
 
 /* A card's picture covers its frame whatever the photo's shape. EmDash's image ships `height: auto` outside the
    layers, which would otherwise leave a landscape photo short in a portrait frame. */
-.card-photo > img.photo-lean {
+.card-photo img.photo-lean {
   @apply size-full object-cover;
 }
 
