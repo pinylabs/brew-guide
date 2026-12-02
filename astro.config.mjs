@@ -28,7 +28,7 @@ export default defineConfig({
 			options: {
 				variants: [
 					{ src: ["@fontsource-variable/fraunces/files/fraunces-latin-full-normal.woff2"], weight: "300 700", style: "normal" },
-					{ src: ["@fontsource-variable/fraunces/files/fraunces-latin-full-italic.woff2"], weight: "300 700", style: "italic" },
+					{ src: ["@fontsource-variable/fraunces/files/fraunces-latin-wonk-italic.woff2"], weight: "300 700", style: "italic" },
 				],
 			},
 		},
