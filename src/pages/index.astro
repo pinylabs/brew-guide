@@ -1,4 +1,5 @@
 ---
+import { ClientRouter } from "astro:transitions";
 import { Font, Picture } from "astro:assets";
 // The preview home, from its accepted design. The full template is being built by the Pinies;
 // until then this page is the theme's home and the rest of the site is EmDash's own template.
@@ -32,6 +33,7 @@ import "../styles/global.css";
 <Font cssVariable="--font-fraunces" preload={[{ style: "normal" }]} />
 <Font cssVariable="--font-dm-sans" />
 <Font cssVariable="--font-dm-mono" />
+<ClientRouter />
 </head>
 <body>
 <header class="absolute inset-x-0 top-0 z-5"><div class="wrap flex h-20 items-center justify-between">
@@ -68,7 +70,7 @@ import "../styles/global.css";
 <section class="beans-shade relative isolate grid h-130 place-items-center overflow-hidden"><Picture formats={["avif", "webp"]} class="motion-drift absolute inset-0 -z-2 size-full object-cover opacity-55" src={beans} widths={[800, 1200, 1600]} sizes="100vw" alt="Roasted coffee beans in a white bowl" loading="lazy" /><blockquote class="motion-fade max-w-quote px-6 text-center font-wonk text-quote italic max-md:text-quote-sm">“Weigh your coffee. It changes more than any machine.”<small class="mt-4.5 block font-mono text-xs text-neutral-400 not-italic">Start here: beans, grind and water · Photo: <a href="https://unsplash.com/photos/brown-coffee-beans-in-white-ceramic-bowl-fHZYP7QR8NI">Alin Luna</a></small></blockquote></section>
 </main>
 <SiteFooter entrance />
-<script is:inline>
+<script is:inline data-astro-rerun>
 // The Pinies' entrance: when a row of them comes into view, they play the next of the public site's four, in order,
 // remembered in this browser, never random. Reduced motion, no storage or no script: the Pinies simply stand there.
 (() => {
