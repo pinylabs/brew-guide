@@ -40,11 +40,11 @@ const postsWithTags = posts.map((post) => ({
 				<p class="text-xl text-neutral-400">No posts yet.</p>
 			) : (
 				<ul class="cards">
-					{postsWithTags.map(({ post, tags }) => (
+					{postsWithTags.map(({ post, tags }, index) => (
 						<li>
 							<a class="group block" href={`/posts/${post.id}`}>
 								{post.data.featured_image && (
-									<div class="card-photo" {...post.edit.featured_image}><Image class="photo-lean" image={post.data.featured_image} /></div>
+									<div class="card-photo" {...post.edit.featured_image}><Image class="photo-lean" image={post.data.featured_image} priority={index === 0} /></div>
 								)}
 								<h2 class="card-title" {...post.edit.title}>{post.data.title}</h2>
 							</a>

@@ -48,7 +48,7 @@ const guidesWithTags = guides.map((post) => ({
 								<a class="group block" href={`/guides/${post.id}`}>
 									{post.data.featured_image && (
 										<div class="card-photo aspect-3/4" {...post.edit.featured_image}>
-											<Image class="photo-lean" image={post.data.featured_image} />
+											<Image class="photo-lean" image={post.data.featured_image} priority={i === 0} />
 											<span class="photo-tag">{String(i + 1).padStart(2, "0")} {post.data.title.toLowerCase()}</span>
 										</div>
 									)}

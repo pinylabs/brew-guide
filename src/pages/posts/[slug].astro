@@ -49,7 +49,7 @@ const categories = post.data.terms?.category ?? [];
 			{
 				post.data.featured_image && (
 					<div class="mb-10 overflow-hidden rounded-photo bg-neutral-800 dark:bg-neutral-950 max-md:mb-7" {...post.edit.featured_image}>
-						<Image class="block aspect-video h-auto w-full object-cover" image={post.data.featured_image} />
+						<Image class="block aspect-video h-auto w-full object-cover" image={post.data.featured_image} priority />
 					</div>
 				)
 			}

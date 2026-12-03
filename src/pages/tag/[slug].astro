@@ -49,11 +49,11 @@ if (Astro.cache?.enabled) {
 				<p class="text-xl text-neutral-400">No posts with this tag yet.</p>
 			) : (
 				<ul class="cards">
-					{posts.map((post) => (
+					{posts.map((post, index) => (
 						<li>
 							<a class="group block" href={`/posts/${post.id}`}>
 								{post.data.featured_image && (
-									<div class="card-photo" {...post.edit.featured_image}><Image class="photo-lean" image={post.data.featured_image} /></div>
+									<div class="card-photo" {...post.edit.featured_image}><Image class="photo-lean" image={post.data.featured_image} priority={index === 0} /></div>
 								)}
 								<h2 class="card-title" {...post.edit.title}>{post.data.title}</h2>
 							</a>
