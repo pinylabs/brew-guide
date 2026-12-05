@@ -11,9 +11,9 @@ function localWithSubsets() {
 	const base = fontProviders.local();
 	return {
 		name: "local-subsets",
-		init: (context) => base.init(context),
-		resolveFont(options) {
-			const resolved = base.resolveFont(options);
+		init: (context) => base.init?.(context),
+		async resolveFont(options) {
+			const resolved = await base.resolveFont(options);
 			const variants = options.options?.variants ?? [];
 			return {
 				fonts: (resolved?.fonts ?? []).map((font, index) =>
