@@ -30,7 +30,7 @@ import "../styles/global.css";
 <meta property="og:image" content={new URL("/share.jpg", Astro.url).href}>
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href={new URL("/", Astro.url).href}>
-<Font cssVariable="--font-fraunces" preload={[{ style: "normal" }]} />
+<Font cssVariable="--font-fraunces" preload={[{ style: "normal", subset: "primary" }]} />
 <Font cssVariable="--font-dm-sans" />
 <Font cssVariable="--font-dm-mono" />
 <ClientRouter />
